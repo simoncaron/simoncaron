@@ -10,7 +10,7 @@
 ### Recent releases I've contributed to 📦️
 
 
-- [bpg/terraform-provider-proxmox](https://github.com/bpg/terraform-provider-proxmox) ([v0.125.2](https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.125.2), 4 days ago)
+- [bpg/terraform-provider-proxmox](https://github.com/bpg/terraform-provider-proxmox) ([v0.127.0](https://github.com/bpg/terraform-provider-proxmox/releases/tag/v0.127.0), 1 day ago)
   - Terraform / OpenTofu Provider for Proxmox VE
 - [simoncaron/ansible-role-pve_acme](https://github.com/simoncaron/ansible-role-pve_acme) ([2.0.0](https://github.com/simoncaron/ansible-role-pve_acme/releases/tag/2.0.0), 6 months ago)
   - Ansible Role - Acme Certificate Management for Proxmox VE
@@ -18,13 +18,13 @@
 ### Recent starred projects ⭐️
 
 
-- [lxc/incus-ui](https://github.com/lxc/incus-ui) (42)
+- [lxc/incus-ui](https://github.com/lxc/incus-ui) (44)
   - Manage your Incus deployment from the web
-- [asciimoo/nogon](https://github.com/asciimoo/nogon) (6447)
+- [asciimoo/nogon](https://github.com/asciimoo/nogon) (6458)
   - Your own search engine
-- [lxc/incus-deploy](https://github.com/lxc/incus-deploy) (160)
+- [lxc/incus-deploy](https://github.com/lxc/incus-deploy) (161)
   - Deployment playbooks, configurations and scripts for Incus
 - [evrardjp/ansible-keepalived](https://github.com/evrardjp/ansible-keepalived) (108)
   - Keepalived role for ansible deployment
-- [nasty-project/nasty](https://github.com/nasty-project/nasty) (463)
+- [nasty-project/nasty](https://github.com/nasty-project/nasty) (470)
   - bcachefs based NAS solution
